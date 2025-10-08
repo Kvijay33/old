@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111899849449",
+    "project_id": "vijayk-2a2f5",
+    "storage_bucket": "vijayk-2a2f5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111899849449:android:93eafb7aabeece185ab678",
+        "android_client_info": {
+          "package_name": "com.example.vk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlXFQPmAz6kNlkmWgxHDky1eCILHfeq28"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
